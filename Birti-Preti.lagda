@@ -1,0 +1,65 @@
+\begin{code}
+open import Level
+  using (
+    Level
+  )
+open import Function
+  using (
+    _$_
+  )
+open import Data.Sum
+  using (
+    _⊎_
+  )
+open import Data.Product
+  as Σ
+  using (
+    _×_;
+    ∃;
+    Σ
+  )
+open import Relation.Nullary
+  using (
+    ¬_
+  )
+
+prenuLevel : Level
+prenuLevel = {!!}
+
+Prenu : Set prenuLevel
+Prenu = {!!}
+
+birtiLevel : Level → Level
+birtiLevel = {!!}
+
+Birti : ∀ {a} → Prenu → Set a → Set (birtiLevel a)
+Birti = {!!}
+
+MaptiBirti : ∀ {a} → Prenu → Set a → Set (birtiLevel a)
+MaptiBirti = {!!}
+
+selkaiLevel : Level
+selkaiLevel = {!!}
+
+Selkai : Set selkaiLevel
+Selkai = {!!}
+
+ckajiLevel : Level → Level
+ckajiLevel = {!!}
+
+Ckaji : ∀ {a} → {A : Set a} → A → Selkai → Set (ckajiLevel a)
+Ckaji = {!!}
+
+fasnuLevel : Level
+fasnuLevel = {!!}
+
+Fasnu : Set fasnuLevel
+Fasnu = {!!}
+
+FriliCumki : ∀ {a} → Set a → Set a
+FriliCumki = {!!}
+
+preti : let K = λ s → (p : Prenu) → FriliCumki $ MaptiBirti p $ Ckaji p s in
+        (∃ K) ⊎ ¬ (∃ K)
+preti = {!!}
+\end{code}
