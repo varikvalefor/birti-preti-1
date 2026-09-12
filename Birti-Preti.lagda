@@ -65,12 +65,6 @@ ckajiLevel = {!!}
 Ckaji : ∀ {a} → {A : Set a} → A → Selkai → Set (ckajiLevel a)
 Ckaji = {!!}
 
-fasnuLevel : Level
-fasnuLevel = {!!}
-
-Fasnu : Set fasnuLevel
-Fasnu = {!!}
-
 FriliCumki : ∀ {a} → Set a → Set a
 FriliCumki = {!!}
 
