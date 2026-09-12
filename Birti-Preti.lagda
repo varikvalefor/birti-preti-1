@@ -29,11 +29,26 @@ prenuLevel = {!!}
 Prenu : Set prenuLevel
 Prenu = {!!}
 
+Vilco : ∀ {a} → Prenu → Set a → Set (prenuLevel Level.⊔ a)
+Vilco = {!!}
+
+djunoLevel : Level → Level
+djunoLevel = {!!}
+
+Djuno : ∀ {a} → Prenu → Set a → Set (djunoLevel a)
+Djuno = {!!}
+
+kriciLevel : Level
+kriciLevel = {!!}
+
+Krici : ∀ {a} → Prenu → Set a → Set kriciLevel
+Krici = {!!}
+
 birtiLevel : Level → Level
 birtiLevel = {!!}
 
-Birti : ∀ {a} → Prenu → Set a → Set (birtiLevel a)
-Birti = {!!}
+Birti : ∀ {a} → Prenu → Set a → Set (prenuLevel Level.⊔ kriciLevel)
+Birti p x = ¬_ (Vilco p $ ¬ Krici p x) × Krici p (Djuno p x)
 
 MaptiBirti : ∀ {a} → Prenu → Set a → Set (birtiLevel a)
 MaptiBirti = {!!}
