@@ -65,10 +65,10 @@ ckajiLevel = {!!}
 Ckaji : ∀ {a} → {A : Set a} → A → Selkai → Set (ckajiLevel a)
 Ckaji = {!!}
 
-FriliCumki : ∀ {a} → Set a → Set a
+FriliCumki : ∀ {a} → Prenu → Set a → Set a
 FriliCumki = {!!}
 
-preti : let K = λ s → (p : Prenu) → FriliCumki $ MaptiBirti p $ Ckaji p s in
+preti : let K = λ s → (p : Prenu) → FriliCumki p $ MaptiBirti p $ Ckaji p s in
         (∃ K) ⊎ ¬ (∃ K)
 preti = {!!}
 \end{code}
