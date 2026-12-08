@@ -59,6 +59,8 @@ Djuno : ∀ {a} → Prenu → Set a → Set (djunoLevel a)
 Djuno = {!!}
 \end{code}
 
+\section{zo'e je lo ctaipe pe lo su'u krici}
+
 \begin{code}
 kriciLevel : Level
 kriciLevel = {!!}
