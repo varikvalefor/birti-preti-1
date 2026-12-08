@@ -74,7 +74,9 @@ Birti p x = ¬_ (Vilco p $ ¬ Krici p x) × Krici p (Djuno p x)
 \begin{code}
 MaptiBirti : ∀ {a} → Prenu → Set a → Set (birtiLevel a)
 MaptiBirti = {!!}
+\end{code}
 
+\begin{code}
 selkaiLevel : Level
 selkaiLevel = {!!}
 
