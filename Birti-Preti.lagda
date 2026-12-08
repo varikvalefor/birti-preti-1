@@ -49,7 +49,9 @@ djunoLevel = {!!}
 \begin{code}
 Djuno : ∀ {a} → Prenu → Set a → Set (djunoLevel a)
 Djuno = {!!}
+\end{code}
 
+\begin{code}
 kriciLevel : Level
 kriciLevel = {!!}
 
