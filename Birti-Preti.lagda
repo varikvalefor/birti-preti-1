@@ -102,6 +102,8 @@ Selkai : Set selkaiLevel
 Selkai = {!!}
 \end{code}
 
+\section{lo ctaipe co su'u ckaji}
+
 \begin{code}
 ckajiLevel : Level → Level
 ckajiLevel = {!!}
