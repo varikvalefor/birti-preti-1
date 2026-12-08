@@ -83,6 +83,8 @@ Birti : ∀ {a} → Prenu → Set a → Set (prenuLevel Level.⊔ kriciLevel)
 Birti p x = ¬_ (Vilco p $ ¬ Krici p x) × Krici p (Djuno p x)
 \end{code}
 
+\section{lo ctaipe pe lo su'u mapti birti}
+
 \begin{code}
 MaptiBirti : ∀ {a} → Prenu → Set a → Set (birtiLevel a)
 MaptiBirti = {!!}
