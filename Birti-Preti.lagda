@@ -59,7 +59,9 @@ kriciLevel = {!!}
 \begin{code}
 Krici : ∀ {a} → Prenu → Set a → Set kriciLevel
 Krici = {!!}
+\end{code}
 
+\begin{code}
 birtiLevel : Level → Level
 birtiLevel = {!!}
 
