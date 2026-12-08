@@ -99,7 +99,9 @@ Ckaji = {!!}
 \begin{code}
 FriliCumki : ∀ {a} → Prenu → Set a → Set a
 FriliCumki = {!!}
+\end{code}
 
+\begin{code}
 preti : let K = λ s → (p : Prenu) → FriliCumki p $ MaptiBirti p $ Ckaji p s in
         (∃ K) ⊎ ¬ (∃ K)
 preti = {!!}
