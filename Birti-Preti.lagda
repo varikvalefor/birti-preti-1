@@ -39,7 +39,9 @@ Prenu = {!!}
 \begin{code}
 Vilco : ∀ {a} → Prenu → Set a → Set (prenuLevel Level.⊔ a)
 Vilco = {!!}
+\end{code}
 
+\begin{code}
 djunoLevel : Level → Level
 djunoLevel = {!!}
 
