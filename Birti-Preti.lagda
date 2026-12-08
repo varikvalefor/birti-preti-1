@@ -79,9 +79,12 @@ MaptiBirti = {!!}
 \begin{code}
 selkaiLevel : Level
 selkaiLevel = {!!}
+\end{code}
 
+\begin{code}
 Selkai : Set selkaiLevel
 Selkai = {!!}
+\end{code}
 
 ckajiLevel : Level → Level
 ckajiLevel = {!!}
