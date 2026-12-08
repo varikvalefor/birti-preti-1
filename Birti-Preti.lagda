@@ -89,7 +89,9 @@ Selkai = {!!}
 \begin{code}
 ckajiLevel : Level → Level
 ckajiLevel = {!!}
+\end{code}
 
+\begin{code}
 Ckaji : ∀ {a} → {A : Set a} → A → Selkai → Set (ckajiLevel a)
 Ckaji = {!!}
 
