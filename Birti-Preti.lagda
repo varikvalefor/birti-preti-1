@@ -90,7 +90,7 @@ MaptiBirti : ∀ {a} → Prenu → Set a → Set (birtiLevel a)
 MaptiBirti = {!!}
 \end{code}
 
-\section{lo zilkai ctaipe}
+\section{zo'e je lo zilkai ctaipe}
 
 \begin{code}
 zilkaiLevel : Level
