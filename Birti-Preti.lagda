@@ -44,7 +44,9 @@ Vilco = {!!}
 \begin{code}
 djunoLevel : Level → Level
 djunoLevel = {!!}
+\end{code}
 
+\begin{code}
 Djuno : ∀ {a} → Prenu → Set a → Set (djunoLevel a)
 Djuno = {!!}
 
