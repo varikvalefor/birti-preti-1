@@ -93,13 +93,13 @@ MaptiBirti = {!!}
 \section{lo zilkai ctaipe}
 
 \begin{code}
-selkaiLevel : Level
-selkaiLevel = {!!}
+zilkaiLevel : Level
+zilkaiLevel = {!!}
 \end{code}
 
 \begin{code}
-Selkai : Set selkaiLevel
-Selkai = {!!}
+Zilkai : Set zilkaiLevel
+Zilkai = {!!}
 \end{code}
 
 \section{zo'e je lo ctaipe co su'u ckaji}
@@ -110,7 +110,7 @@ ckajiLevel = {!!}
 \end{code}
 
 \begin{code}
-Ckaji : ∀ {a} → {A : Set a} → A → Selkai → Set (ckajiLevel a)
+Ckaji : ∀ {a} → {A : Set a} → A → Zilkai → Set (ckajiLevel a)
 Ckaji = {!!}
 \end{code}
 
