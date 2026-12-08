@@ -24,7 +24,9 @@ open import Relation.Nullary
   using (
     ¬_
   )
+\end{code}
 
+\begin{code}
 prenuLevel : Level
 prenuLevel = {!!}
 
