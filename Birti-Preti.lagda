@@ -71,6 +71,8 @@ Krici : ∀ {a} → Prenu → Set a → Set kriciLevel
 Krici = {!!}
 \end{code}
 
+\section{zo'e je lo ctaipe pe lo su'u birti}
+
 \begin{code}
 birtiLevel : Level → Level
 birtiLevel = {!!}
