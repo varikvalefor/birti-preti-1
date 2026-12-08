@@ -86,6 +86,7 @@ Selkai : Set selkaiLevel
 Selkai = {!!}
 \end{code}
 
+\begin{code}
 ckajiLevel : Level → Level
 ckajiLevel = {!!}
 
