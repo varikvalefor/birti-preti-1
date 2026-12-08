@@ -121,6 +121,8 @@ FriliCumki : ∀ {a} → Prenu → Set a → Set a
 FriliCumki = {!!}
 \end{code}
 
+\section{le preti}
+
 \begin{code}
 preti : let K = λ s → (p : Prenu) → FriliCumki p $ MaptiBirti p $ Ckaji p s in
         (∃ K) ⊎ ¬ (∃ K)
