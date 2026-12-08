@@ -114,6 +114,8 @@ Ckaji : ∀ {a} → {A : Set a} → A → Selkai → Set (ckajiLevel a)
 Ckaji = {!!}
 \end{code}
 
+\section{lo ctaipe co su'u frili cumki}
+
 \begin{code}
 FriliCumki : ∀ {a} → Prenu → Set a → Set a
 FriliCumki = {!!}
