@@ -64,7 +64,9 @@ Krici = {!!}
 \begin{code}
 birtiLevel : Level → Level
 birtiLevel = {!!}
+\end{code}
 
+\begin{code}
 Birti : ∀ {a} → Prenu → Set a → Set (prenuLevel Level.⊔ kriciLevel)
 Birti p x = ¬_ (Vilco p $ ¬ Krici p x) × Krici p (Djuno p x)
 
