@@ -98,6 +98,7 @@ zilkaiLevel = {!!}
 \end{code}
 
 \begin{code}
+-- TODO: .i la .varik. cu nelci lo da'i su'u zengau pe'a la'oi .Zilkai. le ka ce'u me'oi .level. ke vrici mapti  .i xu frili cumki  .i na birti lo du'u xu kau ctaipe lo su'u zengau pe'a le se ctaipe be la preti le ka ce'u pluja
 Zilkai : Set zilkaiLevel
 Zilkai = {!!}
 \end{code}
