@@ -94,7 +94,9 @@ ckajiLevel = {!!}
 \begin{code}
 Ckaji : ∀ {a} → {A : Set a} → A → Selkai → Set (ckajiLevel a)
 Ckaji = {!!}
+\end{code}
 
+\begin{code}
 FriliCumki : ∀ {a} → Prenu → Set a → Set a
 FriliCumki = {!!}
 
